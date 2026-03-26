@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #2e2e3a;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 24px;
+}
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.rotulo-oficinas {
+    background-color: #001a5e;
+    width: 540px;
+    max-width: 100%;
+    box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-linea {
+    width: 100%;
+    padding: 18px 28px;
+    font-weight: 700;
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    background-color: #001a5e;
+    border-bottom: 3px solid #ffffff;
+    display: block;
+    line-height: 1.3;
+}
+
+.ucr-footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 18px 12px;
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #001a5e;
+    letter-spacing: 2px;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.rotulo-campana {
+    background-color: #FFDE59;
+    width: 540px;
+    max-width: 100%;
+    box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.campana-contenido {
+    padding: 36px 28px 32px 28px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.mensaje-principal {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.mensaje-principal h1 {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #4b1e7c;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.frase-respeto {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #4b1e7c;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.frase-respeto span {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: 800;
+    font-size: 1.55rem;
+}
+
+.imagenes-pareja {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.img-duo {
+    width: auto;
+    max-width: 45%;
+    max-height: 160px;
+    object-fit: contain;
+    background: transparent;
+    display: block;
+}
+
+.logos-institucionales {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: baseline;
+    gap: 28px;
+    margin-top: 20px;
+    border-top: 2px solid #b87c3a;
+    padding-top: 28px;
+}
+
+.entidad {
+    text-align: center;
+    flex: 1;
+    min-width: 140px;
+}
+
+.entidad .sigla {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #2c1a4a;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    background: rgba(75, 30, 124, 0.1);
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 40px;
+}
+
+.entidad .nombre {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #2c1a4a;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    line-height: 1.3;
+}
+
+.sello-etico {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #4b1e7c;
+    opacity: 0.8;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 780px) {
+    .contenedor {
+        gap: 32px;
+    }
+    .item-linea {
+        padding: 14px 20px;
+        font-size: 1.2rem;
+    }
+    .ucr-footer {
+        font-size: 2.2rem;
+        padding: 14px 12px;
+    }
+    .mensaje-principal h1 {
+        font-size: 1.9rem;
+    }
+    .frase-respeto {
+        font-size: 1.25rem;
+    }
+    .logos-institucionales {
+        gap: 20px;
+    }
+    .entidad .sigla {
+        font-size: 1.7rem;
+        padding: 4px 14px;
+    }
+}
+
+@media (max-width: 580px) {
+    .item-linea {
+        font-size: 1rem;
+        padding: 12px 16px;
+    }
+    .ucr-footer {
+        font-size: 1.9rem;
+    }
+    .mensaje-principal h1 {
+        font-size: 1.7rem;
+    }
+    .campana-contenido {
+        padding: 24px 20px;
+    }
+    .imagenes-pareja {
+        margin: 16px 0;
+    }
+    .img-duo {
+        max-width: 80%;
+        max-height: 130px;
+    }
+}
+
+.rotulo-oficinas:hover,
+.rotulo-campana:hover {
+    transform: translateY(-4px);
+}
